@@ -1,0 +1,33 @@
+# Alacritty Configuration (v0.17+ TOML)
+# Reference: https://deepwiki.com/alacritty/alacritty/
+
+[general]
+live_config_reload = true
+
+# Relative imports resolve from this file's directory, making the repo portable.
+# Available Catppuccin flavors:
+#   - themes/catppuccin-mocha.toml     (default)
+#   - themes/catppuccin-macchiato.toml
+#   - themes/catppuccin-frappe.toml
+#   - themes/catppuccin-latte.toml
+import = [
+  "themes/catppuccin-mocha.toml",
+  "fonts.toml",
+]
+
+[window]
+padding = { x = 8, y = 8 }
+dynamic_padding = true
+decorations = "Full"
+opacity = 1.0
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+unfocused_hollow = true
+
+[selection]
+save_to_clipboard = true

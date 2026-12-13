@@ -1,0 +1,11 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Local overrides (optional, ignored if you create one)
+local.toml

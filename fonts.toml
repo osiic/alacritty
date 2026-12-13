@@ -1,0 +1,26 @@
+# Font configuration for Alacritty
+# Requires JetBrainsMono Nerd Font installed on the system.
+# Tip: Replace "JetBrainsMono Nerd Font" with "JetBrainsMono Nerd Font Mono"
+# if you want all Nerd Font glyphs forced into a single cell width.
+
+[font]
+# Alacritty's default is 11.25. With 1.67x X11 display scaling, 7.5 yields a
+# compact, crisp 10x22 px cell (on 1.0x displays, ~9.5-10.5 is typical).
+# Adjust freely — changes apply immediately via live_config_reload.
+size = 7.5
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font"
+style = "Bold Italic"
